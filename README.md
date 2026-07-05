@@ -60,12 +60,6 @@ I'm **Vahid Basha Shaik**, a **Data Analyst** who loves turning raw numbers into
 ## 🌐 Connect With Me
 
 <p>
-  <a href="https://www.youtube.com/@vahidshaik026" target="_blank">
-    <img src="https://img.shields.io/badge/dynamic/json?color=red&label=YouTube&query=%24.items%5B0%5D.statistics.subscriberCount&suffix=%20Subscribers&url=https%3A%2F%2Fwww.googleapis.com%2Fyoutube%2Fv3%2Fchannels%3Fpart%3Dstatistics%26forUsername%3Dvahidshaik026&style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://medium.com/@vahidshaik026" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
   <a href="https://www.instagram.com/vahidshaik026" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
@@ -73,8 +67,6 @@ I'm **Vahid Basha Shaik**, a **Data Analyst** who loves turning raw numbers into
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
-
-> Note: The YouTube subscriber-count badge needs a valid channel ID/API key to render live numbers — swap in your real channel handle or ID once you confirm it, otherwise the badge may show blank.
 
 ---
 
@@ -105,9 +97,7 @@ I'm actively open to opportunities in **data analysis** and related roles. If yo
 
 <p>
   <a href="https://www.linkedin.com/in/vahid-basha-shaik" target="_blank">LinkedIn</a> •
-  <a href="https://www.instagram.com/vahidshaik026" target="_blank">Instagram</a> •
-  <a href="https://medium.com/@vahidshaik026" target="_blank">Medium</a> •
-  <a href="https://www.youtube.com/@vahidshaik026" target="_blank">YouTube</a>
+  <a href="https://www.instagram.com/vahidshaik026" target="_blank">Instagram</a>
 </p>
 
 <p align="center"><i>Thanks for stopping by — let's turn data into something meaningful. 🚀</i></p>
